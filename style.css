@@ -11,7 +11,7 @@
   --accent: #2563eb;
   --accent-hover: #1d4ed8;
   --accent-soft: #dbeafe;
-  --sidebar-width: 260px;
+  --sidebar-width: 272px;
 }
 
 /* 2. ブルーダークテーマ（ネイビーブルー系） */
@@ -65,6 +65,7 @@ body {
 .layout {
   display: flex;
   min-height: 100vh;
+  padding-left: var(--sidebar-width);
 }
 
 /* サイドバー */
@@ -124,6 +125,7 @@ body {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 0.5rem;
   padding: 0.55rem 0.75rem;
   border-radius: 6px;
   color: var(--text-main);
@@ -150,6 +152,8 @@ body {
   background-color: var(--accent-soft);
   color: var(--accent);
   font-weight: 600;
+  white-space: nowrap;
+  flex-shrink: 0;
 }
 
 /* 表示設定エリア */
@@ -180,11 +184,12 @@ body {
   color: var(--text-main);
   border: 1px solid var(--border-color);
   border-radius: 6px;
-  padding: 0.45rem 0.35rem;
+  padding: 0.45rem 0.25rem;
   font-size: 0.8rem;
   cursor: pointer;
   transition: all 0.15s;
   text-align: center;
+  white-space: nowrap;
 }
 
 .control-btn:hover {
@@ -210,9 +215,10 @@ body {
 /* メインコンテンツ */
 .main-content {
   flex: 1;
-  margin-left: var(--sidebar-width);
-  padding: 2rem;
-  max-width: 960px;
+  width: 100%;
+  margin: 0 auto;
+  padding: 2rem 2.5rem;
+  max-width: 1040px;
 }
 
 .section {
@@ -311,6 +317,40 @@ h2 {
   color: var(--text-muted);
 }
 
+/* 大画面（FHD〜WQHD） */
+@media (min-width: 1440px) {
+  :root {
+    --sidebar-width: 288px;
+  }
+
+  .main-content {
+    max-width: 1240px;
+    padding: 2.5rem 3rem;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.25rem;
+  }
+}
+
+/* 超大画面（4K・ウルトラワイド等） */
+@media (min-width: 2000px) {
+  :root {
+    --sidebar-width: 310px;
+  }
+
+  .main-content {
+    max-width: 1480px;
+    padding: 3rem 4rem;
+  }
+
+  .card-grid {
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 1.5rem;
+  }
+}
+
 /* モバイル対応 */
 .mobile-header {
   display: none;
@@ -364,8 +404,11 @@ h2 {
     z-index: 95;
   }
 
+  .layout {
+    padding-left: 0;
+  }
+
   .main-content {
-    margin-left: 0;
     padding: 1.25rem;
   }
 }
