@@ -1,0 +1,46 @@
+[
+  {
+    "id": "ps3-syscon-rust-cli",
+    "title": "RustでCLIのSyscon UARTツールを作りました。",
+    "date": "2026-11-30",
+    "tags": [
+      "PS3"
+    ],
+    "summary": "Pythonのps3_syscon_uart_script.pyをRustとして移植",
+    "file": "blog/posts/ps3-syscon-rust-cli.md"
+  },
+  {
+    "id": "ps3-syscon-lookup",
+    "title": "PS3 Dev / Syscon Lookup を作った話",
+    "date": "2026-11-29",
+    "tags": [
+      "ツール紹介",
+      "PS3",
+      "Web App"
+    ],
+    "summary": "PS3のSysconエラーコード検索やファン制御テーブル計算、PS3 Dev Wiki管理者様より直接許可をいただいて作成した日本語訳ツールの紹介です。",
+    "file": "blog/posts/ps3-syscon-lookup.md"
+  },
+  {
+    "id": "kin77dan-tools",
+    "title": "日常使い向けのWebツール集「kin77dan Tools」",
+    "date": "2026-11-28",
+    "tags": [
+      "ツール紹介",
+      "Web Tools"
+    ],
+    "summary": "全画面表示できるデジタル時計や履歴付き電卓、ストップウォッチをまとめた自作ツール集の紹介です。",
+    "file": "blog/posts/kin77dan-tools.md"
+  },
+  {
+    "id": "hello-blog",
+    "title": "ブログページを用意しました（書き方メモ）",
+    "date": "2026-11-27",
+    "tags": [
+      "雑記",
+      "お知らせ"
+    ],
+    "summary": "これまで作ったツールの紹介や、修理・電子工作などのメモを書くためのブログを作りました。",
+    "file": "blog/posts/hello-blog.md"
+  }
+]

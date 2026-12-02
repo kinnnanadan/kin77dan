@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ブログ | kin77dan</title>
+  <meta name="description" content="自作ツールの紹介や修理・電子工作・PCまわりの雑記を書くブログページです。">
+
+  <!-- OGP (Discord / LINE 用) -->
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://kinnnanadan.github.io/kin77dan/blog.html">
+  <meta property="og:site_name" content="kin77dan">
+  <meta property="og:title" content="ブログ | kin77dan">
+  <meta property="og:description" content="自作ツールの紹介や修理・電子工作・PCまわりの雑記を書くブログページです。">
+  <meta property="og:image" content="https://kinnnanadan.github.io/kin77dan/ogp.jpg">
+  <meta property="og:image:width" content="1024">
+  <meta property="og:image:height" content="537">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#3b82f6">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- モバイル用ヘッダー -->
+  <header class="mobile-header">
+    <button id="menu-toggle" class="icon-btn" aria-label="メニューを開く">☰</button>
+    <span class="site-title-mobile">kin77dan</span>
+  </header>
+
+  <!-- オーバーレイ（モバイル時） -->
+  <div id="sidebar-overlay" class="overlay"></div>
+
+  <div class="layout">
+    <!-- サイドメニュー -->
+    <aside id="sidebar" class="sidebar">
+      <div class="sidebar-header">
+        <a href="index.html" class="site-title">kin77dan</a>
+        <p class="site-subtitle">Hardware / DIY / Tech Notes</p>
+      </div>
+
+      <nav class="nav-section">
+        <div class="nav-label">MENU</div>
+        <ul class="nav-list">
+          <li><a href="index.html#top" class="nav-link">トップ</a></li>
+          <li><a href="index.html#projects" class="nav-link">制作物・ツール</a></li>
+          <li><a href="index.html#about" class="nav-link">プロフィール</a></li>
+          <li><a href="blog.html" class="nav-link active">ブログ <span class="badge">Blog</span></a></li>
+        </ul>
+
+        <div class="nav-label">EXTERNAL / SUB-SITES</div>
+        <ul class="nav-list">
+          <li>
+            <a href="https://kinnnanadan.github.io/ps3-syscon-lookup/#home" target="_blank" rel="noopener noreferrer" class="nav-link external">
+              PS3 Dev / Syscon Lookup <span class="badge">別サイト</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://kinnnanadan.github.io/kin77dan-homepage/" target="_blank" rel="noopener noreferrer" class="nav-link external">
+              kin77dan（軽量版） <span class="badge">軽量版</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://kinnnanadan.github.io/kin77dan-tools/" target="_blank" rel="noopener noreferrer" class="nav-link external">
+              kin77dan Tools <span class="badge">ツール</span>
+            </a>
+          </li>
+          <li>
+            <a href="https://github.com/kinnnanadan" target="_blank" rel="noopener noreferrer" class="nav-link external">
+              GitHub ↗
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- 表示設定（テーマ・文字サイズ） -->
+      <div class="sidebar-settings">
+        <div class="setting-group">
+          <span class="setting-label">テーマ</span>
+          <div class="option-group" role="group" aria-label="テーマ変更">
+            <button type="button" class="control-btn theme-btn" data-theme-val="light">ライト</button>
+            <button type="button" class="control-btn theme-btn active" data-theme-val="blue">ブルー</button>
+            <button type="button" class="control-btn theme-btn" data-theme-val="dark">ブラック</button>
+          </div>
+        </div>
+
+        <div class="setting-group">
+          <span class="setting-label">文字サイズ</span>
+          <div class="option-group" role="group" aria-label="文字サイズ変更">
+            <button type="button" class="control-btn size-btn" data-size="small">小</button>
+            <button type="button" class="control-btn size-btn active" data-size="medium">中</button>
+            <button type="button" class="control-btn size-btn" data-size="large">大</button>
+          </div>
+        </div>
+      </div>
+    </aside>
+
+    <!-- メインコンテンツ -->
+    <main class="main-content" id="top">
+      <div id="blog-root">
+        <div class="card">
+          <p class="muted-text">記事を読み込んでいます...</p>
+        </div>
+      </div>
+
+      <footer class="footer">
+        <p>&copy; 2026 kin77dan</p>
+      </footer>
+    </main>
+  </div>
+
+  <script src="script.js"></script>
+  <script src="blog.js"></script>
+</body>
+</html>
